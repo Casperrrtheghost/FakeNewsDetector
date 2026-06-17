@@ -1,0 +1,8 @@
+pandas>=1.0.0
+scikit-learn>=0.24.0
+kagglehub
+joblib
+flask
+flask-cors==4.0.0
+beautifulsoup4==4.12.2
+requests==2.31.0
